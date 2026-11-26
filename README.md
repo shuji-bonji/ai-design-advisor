@@ -99,6 +99,6 @@ node scripts/check-output.mjs --strict <file> # 警告も失敗にする
 ## 関連
 
 - [understanding-llm-through-claude-code](https://github.com/shuji-bonji/understanding-llm-through-claude-code)
-- [ai-agent-architecture](https://github.com/shuji-bonji/ai-agent-architecture)
+- [ai-agent-architecture](https://github.com/shuji-bonji/ai-agent-architecture)（アーカイブ済み。`knowledge/canonical/` の出典の一部）
 - [claude-plugins](https://github.com/shuji-bonji/claude-plugins)
 - [factcheck-skill](https://github.com/shuji-bonji/factcheck-skill) / [fact-checklist](https://github.com/shuji-bonji/fact-checklist)
